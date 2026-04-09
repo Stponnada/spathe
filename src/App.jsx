@@ -63,10 +63,12 @@ function App() {
         <div className="hero-backdrop" aria-hidden="true"></div>
 
         <nav className="topbar">
-          <a className="brand" href="#top">
-            spathe
-          </a>
-          <div className="topbar-note">Earth to orbit to surface habitats</div>
+          <a className="brand" href="#top">spathe</a>
+          <div className="topbar-links">
+            <a className="topbar-link" href="#prototype">Prototype</a>
+            <a className="topbar-link" href="#roadmap">Roadmap</a>
+            <a className="topbar-link topbar-link-cta" href="#space-bridge">Our Mission</a>
+          </div>
         </nav>
 
         <div className="hero-content" id="top">
@@ -175,31 +177,28 @@ function App() {
               </div>
             </article>
           </div>
+
+          <footer className="footer">
+            <a className="brand" href="#top">
+              spathe
+            </a>
+            <div className="footer-links">
+              <a className="footer-link" href="#prototype">
+                Prototype
+              </a>
+              <a className="footer-link" href="#space-bridge">
+                Earth-Moon-Mars
+              </a>
+              <a className="footer-link" href="#roadmap">
+                Roadmap
+              </a>
+              <a className="footer-link" href="#applications">
+                Applications
+              </a>
+            </div>
+          </footer>
         </section>
       </main>
-
-      <footer className="footer">
-        <a className="brand" href="#top">
-          spathe
-        </a>
-        <div className="footer-links">
-          <a className="footer-link" href="#prototype">
-            Prototype
-          </a>
-          <a className="footer-link" href="#space-bridge">
-            Earth-Moon-Mars
-          </a>
-          <a className="footer-link" href="#roadmap">
-            Roadmap
-          </a>
-          <a className="footer-link" href="#applications">
-            Applications
-          </a>
-          <a className="footer-link" href="#space-bridge">
-            Manufacturing
-          </a>
-        </div>
-      </footer>
     </div>
   )
 }
