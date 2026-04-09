@@ -70,11 +70,9 @@ function App() {
         </nav>
 
         <div className="hero-content" id="top">
-          <p className="kicker">Build on Earth. Earn the right to build beyond it.</p>
-          <h1>Spathe is building the road to space on Earth, then beyond it.</h1>
+          <h1>Spathe is building the road to Space. On Earth.</h1>
           <p className="hero-copy">
-            Build modular off-grid homes that work in extreme places on Earth, then keep
-            extending the same systems until deployment beyond Earth becomes inevitable.
+                We build habitats for the harshest climates on Earth.<br></br>And for places beyond climate itself.
           </p>
 
           <div className="hero-actions">
@@ -92,45 +90,36 @@ function App() {
         <section className="section foundation-section" id="prototype" aria-label="Foundation section">
           <div className="foundation-overlay"></div>
           <div className="foundation-inner">
-            <div className="section-copy foundation-intro">
-              <p className="kicker">The first step</p>
-              <h2>A small home with the right systems DNA.</h2>
-              <p>
-                Spathe begins with a simple collapsible shelter because space-grade thinking
-                starts with constraints: mobility, off-grid power, clean air, and a structure that
-                can be packed, moved, and deployed quickly.
-              </p>
+            <div className="foundation-left">
+              <p className="kicker">Pilot</p>
+              <h2>HOME SWEET HOME.</h2>
+              <p>Our Habitats are built to sustain.</p>
+              <div className="principles">
+                <article className="principle-card">
+                  <span>01</span>
+                  <h3>Easy to deploy</h3>
+                  <p>Collapsible geometry keeps transport and setup practical.</p>
+                </article>
+                <article className="principle-card">
+                  <span>02</span>
+                  <h3>Off-grid by design</h3>
+                  <p>Solar and battery systems matter now and even more later.</p>
+                </article>
+                <article className="principle-card">
+                  <span>03</span>
+                  <h3>Controlled interior air</h3>
+                  <p>Ventilation is the first layer of full environmental control.</p>
+                </article>
+              </div>
             </div>
 
-            <div className="foundation-capabilities">
-              <p className="kicker">Core capabilities</p>
-            </div>
-            <div className="principles">
-              <article className="principle-card">
-                <span>01</span>
-                <h3>Easy to deploy</h3>
-                <p>Collapsible geometry keeps transport and setup practical.</p>
-              </article>
-              <article className="principle-card">
-                <span>02</span>
-                <h3>Off-grid by design</h3>
-                <p>Solar and battery systems matter now and even more later.</p>
-              </article>
-              <article className="principle-card">
-                <span>03</span>
-                <h3>Controlled interior air</h3>
-                <p>Ventilation is the first layer of full environmental control.</p>
-              </article>
-            </div>
-
-            <div className="thesis-block">
-              <p className="kicker">The thesis</p>
-              <h2>From Earth systems to space systems, one layer at a time.</h2>
-              <p>
-                Mountains force pressure and oxygen thinking. Deserts force dust control and
-                thermal resilience. Polar frontiers force autonomy. The same engineering logic
-                keeps extending until Earth habitats become the foundation of off-world habitats.
-              </p>
+            <div className="foundation-right" id="applications">
+              {markets.map((market) => (
+                <article className="market-card" key={market.title}>
+                  <h3>{market.title}</h3>
+                  <p>{market.description}</p>
+                </article>
+              ))}
             </div>
           </div>
         </section>
@@ -155,44 +144,15 @@ function App() {
           </div>
         </section>
 
-        <section className="section section-grid markets-section" id="applications">
-          <div className="section-copy">
-            <p className="kicker">Applications on Earth</p>
-            <h2>Build habitats people can live in now, then carry the capability outward.</h2>
-            <p>
-              The same system stack that supports high-altitude and desert deployment can support
-              workers, remote teams, and future printed housing programs. Each deployment improves
-              the next version of the habitat platform.
-            </p>
-          </div>
-
-          <div className="markets-grid">
-            {markets.map((market) => (
-              <article className="market-card" key={market.title}>
-                <h3>{market.title}</h3>
-                <p>{market.description}</p>
-                <div className="market-stat">{market.stat}</div>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="section final-statement" id="manufacturing">
-          <div className="final-card">
-            <p className="kicker">Where this leads</p>
-            <h2>From printable plastics on Earth to regolith-ready fabrication in space.</h2>
-            <p>
-              Spathe is developing better ways to 3D print plastics and housing components for
-              immediate use on Earth, especially where housing quality is poor. Those fabrication
-              methods are the bridge to future building with lunar regolith and martian dust.
-            </p>
-          </div>
-        </section>
-
         <section className="section space-bridge" id="space-bridge">
           <div className="section-header section-header-wide">
-            <p className="kicker">The trajectory</p>
+            <p className="kicker">The Journey Forward</p>
             <h2>Earth first. Moon next. Mars after.</h2>
+            <p>
+              Spathe is building better ways to 3D print plastics and housing components on Earth —
+              where housing quality is poor and speed matters. Those same fabrication methods
+              become the bridge to building with lunar regolith and martian dust.
+            </p>
           </div>
 
           <div className="space-grid">
@@ -235,8 +195,8 @@ function App() {
           <a className="footer-link" href="#applications">
             Applications
           </a>
-          <a className="footer-link" href="#manufacturing">
-            3D Printing
+          <a className="footer-link" href="#space-bridge">
+            Manufacturing
           </a>
         </div>
       </footer>
