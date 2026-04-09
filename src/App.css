@@ -1,0 +1,591 @@
+.site-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.09), transparent 22%),
+    #050505;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  padding: 1.5rem 1.25rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 68% 32%, rgba(255, 255, 255, 0.16), transparent 34%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.46)),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.08)),
+    url("/images/hero-earth.jpg");
+  background-position: center 24%;
+  background-size: cover;
+  transform: scale(1.02);
+}
+
+.topbar,
+.hero-content,
+.section,
+.footer {
+  width: min(1320px, calc(100vw - 1rem));
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand,
+.topbar-note,
+.kicker,
+.roadmap-step,
+.market-stat {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.brand {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.topbar-note {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.hero-content {
+  padding-top: 4rem;
+  padding-bottom: 3rem;
+}
+
+.kicker {
+  margin: 0 0 1rem;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+h1,
+h2,
+h3,
+p,
+a,
+strong,
+span {
+  color: #ffffff;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+h1 {
+  max-width: 12ch;
+  font-size: clamp(3.2rem, 8vw, 7rem);
+  line-height: 0.92;
+}
+
+h2 {
+  font-size: clamp(2rem, 4.5vw, 4.2rem);
+  line-height: 0.96;
+}
+
+h3 {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.65;
+}
+
+.hero-copy {
+  max-width: 55ch;
+  margin-top: 1.5rem;
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 1.15rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-solid {
+  background: #ffffff;
+  color: #050505;
+}
+
+.button-outline {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.market-card,
+.final-card {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+}
+
+.section {
+  padding: 6rem 0;
+}
+
+.section-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.section-copy {
+  max-width: 56ch;
+}
+
+.section-copy h2,
+.section-header h2,
+.thesis-block h2,
+.final-card h2 {
+  margin-bottom: 1.2rem;
+}
+
+.section-copy p + p,
+.final-card p + p {
+  margin-top: 1rem;
+}
+
+.principles,
+.markets-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.principle-card {
+  padding: 0.2rem 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+  min-height: auto;
+  box-shadow: none;
+}
+
+.principle-card span {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  border: none;
+  margin-bottom: 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.principle-card h3,
+.market-card h3,
+.roadmap-content h3 {
+  margin-bottom: 0.55rem;
+}
+
+.foundation-section {
+  position: relative;
+  overflow: hidden;
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03)),
+    url("/images/foundation-bg.png");
+  background-position: center;
+  background-size: cover;
+}
+
+.foundation-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.22));
+}
+
+.foundation-inner {
+  position: relative;
+  z-index: 1;
+  width: min(1320px, calc(100vw - 1rem));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  gap: 1rem;
+}
+
+.foundation-inner .section-copy {
+  max-width: 62ch;
+}
+
+.foundation-intro {
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.foundation-capabilities {
+  padding-left: 0.15rem;
+}
+
+.foundation-inner .principles {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.thesis-block {
+  max-width: none;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.thesis-block p {
+  max-width: 72ch;
+}
+
+.section-header {
+  max-width: 760px;
+  margin-bottom: 2rem;
+}
+
+.space-bridge {
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  min-height: 100vh;
+  padding-top: 4rem;
+  padding-bottom: 0;
+  background: #000000;
+}
+
+.section-header-wide {
+  width: min(1320px, calc(100vw - 1rem));
+  max-width: none;
+  margin-inline: auto;
+}
+
+.space-grid {
+  width: 100vw;
+  min-height: calc(100vh - 260px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  background: #000000;
+}
+
+.planet-card {
+  position: relative;
+  min-height: 68vh;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-position: center 2.2rem;
+  background-size: clamp(260px, 27vw, 460px) clamp(260px, 27vw, 460px);
+  background-color: #000000;
+  border: none;
+  border-radius: 0;
+  display: flex;
+  align-items: flex-end;
+}
+
+.planet-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 9.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 1.8rem 1.2rem;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0.72));
+}
+
+.planet-card:first-child .planet-content {
+  padding-left: max(1.2rem, calc((100vw - min(1320px, calc(100vw - 1rem))) / 2));
+}
+
+.planet-card:last-child .planet-content {
+  padding-right: max(1.2rem, calc((100vw - min(1320px, calc(100vw - 1rem))) / 2));
+}
+
+.planet-card:nth-child(2) .planet-content {
+  align-items: center;
+  text-align: center;
+}
+
+.planet-mars .planet-content {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.planet-content span {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.planet-content p {
+  margin-top: 0.55rem;
+  max-width: 38ch;
+}
+
+.planet-earth {
+  background-image: url("/images/earth.avif");
+}
+
+.planet-moon {
+  background-image: url("/images/moon.jpg");
+}
+
+.planet-mars {
+  background-image: url("/images/mars.jpg");
+}
+
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.roadmap-card {
+  position: relative;
+  min-height: 360px;
+  border-radius: 28px;
+  overflow: hidden;
+  background-position: center;
+  background-size: cover;
+}
+
+.roadmap-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  background: transparent;
+}
+
+.roadmap-step,
+.market-stat {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.roadmap-subtitle {
+  margin-bottom: 0.7rem;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.terrain-prototype {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.09), transparent),
+    linear-gradient(180deg, rgba(17, 17, 17, 0.94), rgba(0, 0, 0, 0.94));
+}
+
+.terrain-ladakh {
+  background-image: url("/images/ladakh.jpg");
+}
+
+.terrain-thar {
+  background-image: url("/images/thar.jpg");
+}
+
+.terrain-antarctica {
+  background-image: url("/images/antarctica.jpg");
+}
+
+.markets-section {
+  align-items: stretch;
+}
+
+.markets-grid {
+  grid-template-columns: 1fr;
+}
+
+.market-card {
+  border-radius: 24px;
+  padding: 1.4rem;
+}
+
+.market-stat {
+  margin-top: 1rem;
+}
+
+.final-statement {
+  padding-top: 1rem;
+}
+
+.final-card {
+  border-radius: 30px;
+  padding: 2rem;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)),
+    #050505;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 0 2.5rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.footer-link:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+@media (max-width: 980px) {
+  .section-grid,
+  .roadmap-grid,
+  .markets-grid,
+  .principles,
+  .footer {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-bottom: 1.5rem;
+  }
+
+  .space-grid {
+    min-height: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .planet-card {
+    min-height: 56vh;
+    background-size: clamp(250px, 58vw, 420px) clamp(250px, 58vw, 420px);
+    background-position: center 1.2rem;
+  }
+
+  .hero-content {
+    padding-top: 3rem;
+  }
+
+  .foundation-inner {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .foundation-inner .principles {
+    grid-template-columns: 1fr;
+  }
+
+  .principle-card {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .topbar,
+  .hero-content,
+  .section,
+  .footer,
+  .foundation-inner,
+  .section-header-wide {
+    width: min(1320px, calc(100vw - 0.75rem));
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  h1 {
+    font-size: clamp(2.8rem, 14vw, 4.8rem);
+  }
+
+  h2 {
+    font-size: clamp(1.9rem, 10vw, 3rem);
+  }
+
+  .final-card,
+  .roadmap-card,
+  .principle-card,
+  .market-card {
+    border-radius: 22px;
+  }
+
+  .planet-card {
+    min-height: 52vh;
+    background-size: clamp(220px, 72vw, 340px) clamp(220px, 72vw, 340px);
+  }
+}
